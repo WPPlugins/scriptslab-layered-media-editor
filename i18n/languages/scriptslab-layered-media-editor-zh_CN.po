@@ -1,0 +1,172 @@
+# Copyright (C) 2026 WP Scripts
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ScriptsLab Layered Media Editor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/scriptslab-layered-media-editor\n"
+"POT-Creation-Date: 2026-11-30T13:34:42+00:00\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Last-Translator: WP Scripts\n"
+"Language-Team: Chinese (China)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: scriptslab-layered-media-editor\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+msgid "ScriptsLab Layered Media Editor"
+msgstr "ScriptsLab Layered Media Editor"
+
+#. Description of the plugin
+msgid "Browser based image editor for WordPress media. Edit attachments with layers, crop, resize, rotate, flip, text, shapes, filters and more, and restore the original at any time."
+msgstr "适用于 WordPress 媒体的浏览器图像编辑器。可使用图层、裁剪、调整大小、旋转、翻转、文字、形状、滤镜等功能编辑附件，并可随时恢复原图。"
+
+#. Author of the plugin
+msgid "WP Scripts"
+msgstr "WP Scripts"
+
+#: includes/admin/class-scriptslab-admin-assets.php:103
+#: includes/admin/class-scriptslab-admin-editor.php:84
+#: includes/admin/class-scriptslab-admin-editor.php:85
+#: includes/admin/class-scriptslab-admin-editor.php:107
+#: includes/admin/views/html-editor.php:22
+#: includes/admin/views/html-notice-review.php:22
+msgid "ScriptsLab"
+msgstr "ScriptsLab"
+
+#: includes/admin/class-scriptslab-admin-assets.php:104
+msgid "Edit with ScriptsLab"
+msgstr "使用 ScriptsLab 编辑"
+
+#: includes/admin/class-scriptslab-admin-assets.php:105
+msgid ""
+"You have unsaved changes!\n"
+"\n"
+"Your changes will be lost if you close the editor without saving."
+msgstr ""
+"您有未保存的更改！\n"
+"\n"
+"如果不保存就关闭编辑器，您的更改将会丢失。"
+
+#: includes/admin/class-scriptslab-admin-editor.php:106
+msgid "Sorry, this image cannot be edited."
+msgstr "抱歉，此图像无法编辑。"
+
+#: includes/admin/class-scriptslab-admin-editor.php:169
+#: includes/admin/views/html-editor.php:28
+msgid "Loading…"
+msgstr "正在加载…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:170
+msgid "Please wait… Saving image…"
+msgstr "请稍候… 正在保存图像…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:171
+msgid "Please wait… Restoring original image…"
+msgstr "请稍候… 正在恢复原图…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:172
+msgid "Sorry, the image could not be loaded."
+msgstr "抱歉，无法加载图像。"
+
+#: includes/admin/class-scriptslab-admin-editor.php:173
+msgid "Something went wrong. Please try again."
+msgstr "出错了，请重试。"
+
+#: includes/admin/class-scriptslab-admin-editor.php:174
+msgid "Restore the original image? Unsaved changes will be lost."
+msgstr "要恢复原图吗？未保存的更改将会丢失。"
+
+#: includes/admin/views/html-editor.php:35
+msgid "Save image"
+msgstr "保存图像"
+
+#: includes/admin/views/html-editor.php:38
+msgid "Restore original"
+msgstr "恢复原图"
+
+#: includes/admin/views/html-editor.php:51
+msgid "Your browser does not support canvas or JavaScript is not enabled."
+msgstr "您的浏览器不支持 canvas，或未启用 JavaScript。"
+
+#: includes/admin/views/html-editor.php:58
+msgid "Preview"
+msgstr "预览"
+
+#: includes/admin/views/html-editor.php:63
+msgid "Colors"
+msgstr "颜色"
+
+#: includes/admin/views/html-editor.php:64
+msgid "Click to change color"
+msgstr "点击更改颜色"
+
+#: includes/admin/views/html-editor.php:69
+msgid "Information"
+msgstr "信息"
+
+#: includes/admin/views/html-editor.php:74
+msgid "Layer details"
+msgstr "图层详情"
+
+#: includes/admin/views/html-editor.php:79
+msgid "Layers"
+msgstr "图层"
+
+#: includes/admin/views/html-editor.php:86
+msgid "Menu"
+msgstr "菜单"
+
+#. translators: %s: Plugin name.
+#: includes/admin/views/html-notice-review.php:21
+msgid "Glad you are finding %s useful!"
+msgstr "很高兴 %s 对您有帮助！"
+
+#: includes/admin/views/html-notice-review.php:28
+msgid "If you have a moment, please help spread the word by leaving a review."
+msgstr "如果您有空，请留下评价，帮助我们推广。"
+
+#: includes/admin/views/html-notice-review.php:31
+msgid "Sure, I will write a review!"
+msgstr "好的，我来写评价！"
+
+#: includes/admin/views/html-notice-review.php:33
+msgid "I have already reviewed it"
+msgstr "我已经评价过了"
+
+#: includes/admin/views/html-notice-review.php:35
+msgid "Maybe later"
+msgstr "以后再说"
+
+#: includes/class-scriptslab-ajax.php:140
+msgid "Sorry, you are not allowed to edit this image."
+msgstr "抱歉，您无权编辑此图像。"
+
+#: includes/class-scriptslab-image-store.php:52
+msgid "The attachment file could not be found."
+msgstr "找不到附件文件。"
+
+#: includes/class-scriptslab-image-store.php:84
+msgid "The original image could not be found."
+msgstr "找不到原图。"
+
+#: includes/class-scriptslab-image-store.php:230
+#: includes/class-scriptslab-image-store.php:243
+msgid "The submitted image data is not valid."
+msgstr "提交的图像数据无效。"
+
+#: includes/class-scriptslab-image-store.php:235
+msgid "The edited image is larger than the maximum upload size."
+msgstr "编辑后的图像超过了最大上传大小。"
+
+#: includes/class-scriptslab-image-store.php:283
+#: includes/class-scriptslab-image-store.php:287
+msgid "The edited image could not be converted to the original format."
+msgstr "无法将编辑后的图像转换为原始格式。"
+
+#: includes/class-scriptslab-image-store.php:302
+msgid "The edited image could not be written to the uploads folder."
+msgstr "无法将编辑后的图像写入上传文件夹。"

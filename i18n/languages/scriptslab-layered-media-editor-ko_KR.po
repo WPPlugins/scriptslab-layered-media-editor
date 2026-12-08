@@ -1,0 +1,172 @@
+# Copyright (C) 2026 WP Scripts
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ScriptsLab Layered Media Editor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/scriptslab-layered-media-editor\n"
+"POT-Creation-Date: 2026-11-30T13:34:42+00:00\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Last-Translator: WP Scripts\n"
+"Language-Team: Korean\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: scriptslab-layered-media-editor\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+msgid "ScriptsLab Layered Media Editor"
+msgstr "ScriptsLab Layered Media Editor"
+
+#. Description of the plugin
+msgid "Browser based image editor for WordPress media. Edit attachments with layers, crop, resize, rotate, flip, text, shapes, filters and more, and restore the original at any time."
+msgstr "워드프레스 미디어용 브라우저 기반 이미지 편집기입니다. 레이어, 자르기, 크기 조절, 회전, 뒤집기, 텍스트, 도형, 필터 등으로 첨부 파일을 편집하고 언제든지 원본으로 복원할 수 있습니다."
+
+#. Author of the plugin
+msgid "WP Scripts"
+msgstr "WP Scripts"
+
+#: includes/admin/class-scriptslab-admin-assets.php:103
+#: includes/admin/class-scriptslab-admin-editor.php:84
+#: includes/admin/class-scriptslab-admin-editor.php:85
+#: includes/admin/class-scriptslab-admin-editor.php:107
+#: includes/admin/views/html-editor.php:22
+#: includes/admin/views/html-notice-review.php:22
+msgid "ScriptsLab"
+msgstr "ScriptsLab"
+
+#: includes/admin/class-scriptslab-admin-assets.php:104
+msgid "Edit with ScriptsLab"
+msgstr "ScriptsLab로 편집"
+
+#: includes/admin/class-scriptslab-admin-assets.php:105
+msgid ""
+"You have unsaved changes!\n"
+"\n"
+"Your changes will be lost if you close the editor without saving."
+msgstr ""
+"저장하지 않은 변경 사항이 있습니다!\n"
+"\n"
+"저장하지 않고 편집기를 닫으면 변경 사항이 사라집니다."
+
+#: includes/admin/class-scriptslab-admin-editor.php:106
+msgid "Sorry, this image cannot be edited."
+msgstr "죄송합니다. 이 이미지는 편집할 수 없습니다."
+
+#: includes/admin/class-scriptslab-admin-editor.php:169
+#: includes/admin/views/html-editor.php:28
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:170
+msgid "Please wait… Saving image…"
+msgstr "잠시 기다려 주세요… 이미지를 저장하는 중…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:171
+msgid "Please wait… Restoring original image…"
+msgstr "잠시 기다려 주세요… 원본 이미지를 복원하는 중…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:172
+msgid "Sorry, the image could not be loaded."
+msgstr "죄송합니다. 이미지를 불러올 수 없습니다."
+
+#: includes/admin/class-scriptslab-admin-editor.php:173
+msgid "Something went wrong. Please try again."
+msgstr "문제가 발생했습니다. 다시 시도해 주세요."
+
+#: includes/admin/class-scriptslab-admin-editor.php:174
+msgid "Restore the original image? Unsaved changes will be lost."
+msgstr "원본 이미지를 복원하시겠습니까? 저장하지 않은 변경 사항은 사라집니다."
+
+#: includes/admin/views/html-editor.php:35
+msgid "Save image"
+msgstr "이미지 저장"
+
+#: includes/admin/views/html-editor.php:38
+msgid "Restore original"
+msgstr "원본 복원"
+
+#: includes/admin/views/html-editor.php:51
+msgid "Your browser does not support canvas or JavaScript is not enabled."
+msgstr "브라우저가 캔버스를 지원하지 않거나 자바스크립트가 활성화되어 있지 않습니다."
+
+#: includes/admin/views/html-editor.php:58
+msgid "Preview"
+msgstr "미리보기"
+
+#: includes/admin/views/html-editor.php:63
+msgid "Colors"
+msgstr "색상"
+
+#: includes/admin/views/html-editor.php:64
+msgid "Click to change color"
+msgstr "클릭하여 색상 변경"
+
+#: includes/admin/views/html-editor.php:69
+msgid "Information"
+msgstr "정보"
+
+#: includes/admin/views/html-editor.php:74
+msgid "Layer details"
+msgstr "레이어 세부 정보"
+
+#: includes/admin/views/html-editor.php:79
+msgid "Layers"
+msgstr "레이어"
+
+#: includes/admin/views/html-editor.php:86
+msgid "Menu"
+msgstr "메뉴"
+
+#. translators: %s: Plugin name.
+#: includes/admin/views/html-notice-review.php:21
+msgid "Glad you are finding %s useful!"
+msgstr "%s이(가) 유용하다니 기쁩니다!"
+
+#: includes/admin/views/html-notice-review.php:28
+msgid "If you have a moment, please help spread the word by leaving a review."
+msgstr "잠시 시간이 있으시다면 리뷰를 남겨 널리 알리는 데 도움을 주세요."
+
+#: includes/admin/views/html-notice-review.php:31
+msgid "Sure, I will write a review!"
+msgstr "네, 리뷰를 작성할게요!"
+
+#: includes/admin/views/html-notice-review.php:33
+msgid "I have already reviewed it"
+msgstr "이미 리뷰를 작성했습니다"
+
+#: includes/admin/views/html-notice-review.php:35
+msgid "Maybe later"
+msgstr "나중에"
+
+#: includes/class-scriptslab-ajax.php:140
+msgid "Sorry, you are not allowed to edit this image."
+msgstr "죄송합니다. 이 이미지를 편집할 권한이 없습니다."
+
+#: includes/class-scriptslab-image-store.php:52
+msgid "The attachment file could not be found."
+msgstr "첨부 파일을 찾을 수 없습니다."
+
+#: includes/class-scriptslab-image-store.php:84
+msgid "The original image could not be found."
+msgstr "원본 이미지를 찾을 수 없습니다."
+
+#: includes/class-scriptslab-image-store.php:230
+#: includes/class-scriptslab-image-store.php:243
+msgid "The submitted image data is not valid."
+msgstr "제출된 이미지 데이터가 올바르지 않습니다."
+
+#: includes/class-scriptslab-image-store.php:235
+msgid "The edited image is larger than the maximum upload size."
+msgstr "편집한 이미지가 최대 업로드 크기보다 큽니다."
+
+#: includes/class-scriptslab-image-store.php:283
+#: includes/class-scriptslab-image-store.php:287
+msgid "The edited image could not be converted to the original format."
+msgstr "편집한 이미지를 원본 형식으로 변환할 수 없습니다."
+
+#: includes/class-scriptslab-image-store.php:302
+msgid "The edited image could not be written to the uploads folder."
+msgstr "편집한 이미지를 업로드 폴더에 저장할 수 없습니다."

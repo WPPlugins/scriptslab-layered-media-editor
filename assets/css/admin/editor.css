@@ -1,0 +1,141 @@
+/**
+ * ScriptsLab editor screen styles.
+ *
+ * Layout adjustments on top of the miniPAINT stylesheet.
+ */
+
+:root {
+  --cvx-toolbar-height: 36px;
+  --cvx-accent: #2271b1;
+  --cvx-accent-hover: #135e96;
+}
+
+body.cvx-editor {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Loading / status overlay */
+.cvx-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(249, 249, 250, 0.7);
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1d2327;
+}
+
+.cvx-overlay.is-visible {
+  display: flex;
+}
+
+.cvx-overlay.is-error {
+  cursor: pointer;
+}
+
+.cvx-overlay.is-error .cvx-overlay__message {
+  padding: 12px 20px;
+  border-left: 4px solid #d63638;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* Toolbar with save/restore and tool attributes */
+body .cvx-toolbar {
+  display: flex;
+  align-items: center;
+  height: var(--cvx-toolbar-height);
+  box-sizing: border-box;
+}
+
+.cvx-toolbar__actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+  padding: 0 10px;
+}
+
+body .cvx-toolbar .attributes {
+  flex: 1 1 auto;
+  width: auto;
+  margin: 0;
+  border: 1px solid transparent;
+}
+
+.cvx-button {
+  padding: 3px 10px;
+  border: 1px solid var(--cvx-accent);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--cvx-accent);
+  font: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cvx-button:hover,
+.cvx-button:focus {
+  border-color: var(--cvx-accent-hover);
+  color: var(--cvx-accent-hover);
+}
+
+.cvx-button--primary {
+  background: var(--cvx-accent);
+  color: #fff;
+}
+
+.cvx-button--primary:hover,
+.cvx-button--primary:focus {
+  background: var(--cvx-accent-hover);
+  color: #fff;
+}
+
+.cvx-button[hidden] {
+  display: none;
+}
+
+/* Keep panels below the toolbar and let the right sidebar scroll */
+body .sidebar_left {
+  top: var(--cvx-toolbar-height);
+}
+
+body .main_wrapper {
+  height: calc(100vh - 2 * var(--cvx-toolbar-height)) !important;
+}
+
+body .sidebar_right {
+  display: block !important;
+  top: var(--cvx-toolbar-height) !important;
+  height: calc(100vh - 2 * var(--cvx-toolbar-height)) !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+/* Menu tweaks */
+body .ddsmoothmenu ul li ul {
+  margin-top: -1px !important;
+  margin-left: 0 !important;
+}
+
+/* Thin scrollbars */
+.cvx-editor ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cvx-editor ::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.cvx-editor ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.cvx-editor ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.6);
+}

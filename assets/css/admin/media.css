@@ -1,0 +1,44 @@
+/**
+ * ScriptsLab media integration styles.
+ */
+
+.cvx-edit-attachment.button,
+.cvx-edit-attachment.button-link {
+  margin-left: 8px;
+}
+
+.cvx-edit-attachment.button-link {
+  vertical-align: baseline;
+}
+
+/* Editor modal */
+.cvx-modal-wrap .media-modal-content {
+  overflow: hidden;
+}
+
+.cvx-modal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cvx-modal__title {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0 50px 0 16px;
+  font-size: 22px;
+  line-height: 50px;
+  border-bottom: 1px solid #dcdcde;
+}
+
+.cvx-modal__frame {
+  flex: 1 1 auto;
+  width: 100%;
+  border: 0;
+}
+
+.cvx-review-notice__separator {
+  margin: 0 4px;
+  color: #c3c4c7;
+}

@@ -1,0 +1,172 @@
+# Copyright (C) 2026 WP Scripts
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ScriptsLab Layered Media Editor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/scriptslab-layered-media-editor\n"
+"POT-Creation-Date: 2026-11-30T13:34:42+00:00\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Last-Translator: WP Scripts\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: scriptslab-layered-media-editor\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Plugin Name of the plugin
+msgid "ScriptsLab Layered Media Editor"
+msgstr "ScriptsLab Layered Media Editor"
+
+#. Description of the plugin
+msgid "Browser based image editor for WordPress media. Edit attachments with layers, crop, resize, rotate, flip, text, shapes, filters and more, and restore the original at any time."
+msgstr "Éditeur d’images dans le navigateur pour les médias WordPress. Modifiez vos fichiers joints avec des calques, recadrage, redimensionnement, rotation, retournement, texte, formes, filtres et plus encore, et restaurez l’original à tout moment."
+
+#. Author of the plugin
+msgid "WP Scripts"
+msgstr "WP Scripts"
+
+#: includes/admin/class-scriptslab-admin-assets.php:103
+#: includes/admin/class-scriptslab-admin-editor.php:84
+#: includes/admin/class-scriptslab-admin-editor.php:85
+#: includes/admin/class-scriptslab-admin-editor.php:107
+#: includes/admin/views/html-editor.php:22
+#: includes/admin/views/html-notice-review.php:22
+msgid "ScriptsLab"
+msgstr "ScriptsLab"
+
+#: includes/admin/class-scriptslab-admin-assets.php:104
+msgid "Edit with ScriptsLab"
+msgstr "Modifier avec ScriptsLab"
+
+#: includes/admin/class-scriptslab-admin-assets.php:105
+msgid ""
+"You have unsaved changes!\n"
+"\n"
+"Your changes will be lost if you close the editor without saving."
+msgstr ""
+"Vous avez des modifications non enregistrées !\n"
+"\n"
+"Vos modifications seront perdues si vous fermez l’éditeur sans enregistrer."
+
+#: includes/admin/class-scriptslab-admin-editor.php:106
+msgid "Sorry, this image cannot be edited."
+msgstr "Désolé, cette image ne peut pas être modifiée."
+
+#: includes/admin/class-scriptslab-admin-editor.php:169
+#: includes/admin/views/html-editor.php:28
+msgid "Loading…"
+msgstr "Chargement…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:170
+msgid "Please wait… Saving image…"
+msgstr "Veuillez patienter… Enregistrement de l’image…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:171
+msgid "Please wait… Restoring original image…"
+msgstr "Veuillez patienter… Restauration de l’image originale…"
+
+#: includes/admin/class-scriptslab-admin-editor.php:172
+msgid "Sorry, the image could not be loaded."
+msgstr "Désolé, l’image n’a pas pu être chargée."
+
+#: includes/admin/class-scriptslab-admin-editor.php:173
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s’est produite. Veuillez réessayer."
+
+#: includes/admin/class-scriptslab-admin-editor.php:174
+msgid "Restore the original image? Unsaved changes will be lost."
+msgstr "Restaurer l’image originale ? Les modifications non enregistrées seront perdues."
+
+#: includes/admin/views/html-editor.php:35
+msgid "Save image"
+msgstr "Enregistrer l’image"
+
+#: includes/admin/views/html-editor.php:38
+msgid "Restore original"
+msgstr "Restaurer l’original"
+
+#: includes/admin/views/html-editor.php:51
+msgid "Your browser does not support canvas or JavaScript is not enabled."
+msgstr "Votre navigateur ne prend pas en charge canvas ou JavaScript n’est pas activé."
+
+#: includes/admin/views/html-editor.php:58
+msgid "Preview"
+msgstr "Aperçu"
+
+#: includes/admin/views/html-editor.php:63
+msgid "Colors"
+msgstr "Couleurs"
+
+#: includes/admin/views/html-editor.php:64
+msgid "Click to change color"
+msgstr "Cliquez pour changer la couleur"
+
+#: includes/admin/views/html-editor.php:69
+msgid "Information"
+msgstr "Informations"
+
+#: includes/admin/views/html-editor.php:74
+msgid "Layer details"
+msgstr "Détails du calque"
+
+#: includes/admin/views/html-editor.php:79
+msgid "Layers"
+msgstr "Calques"
+
+#: includes/admin/views/html-editor.php:86
+msgid "Menu"
+msgstr "Menu"
+
+#. translators: %s: Plugin name.
+#: includes/admin/views/html-notice-review.php:21
+msgid "Glad you are finding %s useful!"
+msgstr "Ravi que %s vous soit utile !"
+
+#: includes/admin/views/html-notice-review.php:28
+msgid "If you have a moment, please help spread the word by leaving a review."
+msgstr "Si vous avez un moment, aidez-nous à le faire connaître en laissant un avis."
+
+#: includes/admin/views/html-notice-review.php:31
+msgid "Sure, I will write a review!"
+msgstr "Bien sûr, je vais écrire un avis !"
+
+#: includes/admin/views/html-notice-review.php:33
+msgid "I have already reviewed it"
+msgstr "J’ai déjà laissé un avis"
+
+#: includes/admin/views/html-notice-review.php:35
+msgid "Maybe later"
+msgstr "Peut-être plus tard"
+
+#: includes/class-scriptslab-ajax.php:140
+msgid "Sorry, you are not allowed to edit this image."
+msgstr "Désolé, vous n’avez pas l’autorisation de modifier cette image."
+
+#: includes/class-scriptslab-image-store.php:52
+msgid "The attachment file could not be found."
+msgstr "Le fichier joint est introuvable."
+
+#: includes/class-scriptslab-image-store.php:84
+msgid "The original image could not be found."
+msgstr "L’image originale est introuvable."
+
+#: includes/class-scriptslab-image-store.php:230
+#: includes/class-scriptslab-image-store.php:243
+msgid "The submitted image data is not valid."
+msgstr "Les données d’image envoyées ne sont pas valides."
+
+#: includes/class-scriptslab-image-store.php:235
+msgid "The edited image is larger than the maximum upload size."
+msgstr "L’image modifiée dépasse la taille maximale de téléversement."
+
+#: includes/class-scriptslab-image-store.php:283
+#: includes/class-scriptslab-image-store.php:287
+msgid "The edited image could not be converted to the original format."
+msgstr "L’image modifiée n’a pas pu être convertie au format d’origine."
+
+#: includes/class-scriptslab-image-store.php:302
+msgid "The edited image could not be written to the uploads folder."
+msgstr "L’image modifiée n’a pas pu être enregistrée dans le dossier des téléversements."
