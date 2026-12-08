@@ -9,7 +9,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-ScriptsLab Layered Media Editor is a photo and image editor for the WordPress media library. Crop, resize, rotate, add text, shapes and filters, and restore the original anytime.
+Edit images in layers right inside the WordPress media library — add text, shapes and overlays without leaving the dashboard.
 
 == Description ==
 
