@@ -13,8 +13,7 @@ Edit images in layers right inside the WordPress media library — add text, sha
 
 == Description ==
 
-ScriptsLab adds a full image editor to the WordPress media library. It has a
-familiar desktop-style interface and works directly on your media attachments.
+ScriptsLab adds a full image editor to the WordPress media library. It has a familiar desktop-style interface and works directly on your media attachments.
 
 = Features =
 
